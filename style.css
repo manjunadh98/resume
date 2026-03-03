@@ -1,0 +1,93 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 11.5pt;
+    line-height: 1.2;
+}
+
+.page {
+    width: 210mm;
+    height: 297mm;
+    padding: 16mm 18mm;
+}
+
+h1 {
+    text-align: center;
+    font-size: 15pt;
+    margin-bottom: 5px;
+}
+
+.contact {
+    text-align: center;
+    font-size: 11pt;
+    margin-bottom: 10px;
+}
+
+.contact a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: black;
+}
+
+.contact i {
+    margin-right: 5px;
+}
+
+h2 {
+    font-size: 12pt;
+    margin-top: 12px;
+    margin-bottom: 4px;
+    border-bottom: 1px solid black;
+    padding-bottom: 2px;
+}
+
+p {
+    margin: 3px 0;
+    text-align: justify;
+}
+
+.edu, .project {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 6px;
+}
+
+.left {
+    width: 75%;
+}
+
+.normal {
+    font-weight: normal;
+}
+
+.right {
+    width: 25%;
+    text-align: right;
+}
+
+ul {
+    padding-left: 18px;
+    margin-top: 3px;
+    margin-bottom: 6px;
+}
+
+li {
+    margin-bottom: 3px;
+    text-align: justify;
+}
+
+@page {
+    size: A4;
+    margin: 0;
+}
+
+@media print {
+    body {
+        margin: 0;
+    }
+}
